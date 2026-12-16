@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0004-median-of-two-sorted-arrays) |
+| [0118-pascals-triangle](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0118-pascals-triangle) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0010-regular-expression-matching) |
+| [0118-pascals-triangle](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0118-pascals-triangle) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Manacher
 |  |
