@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0004-median-of-two-sorted-arrays) |
 | [0118-pascals-triangle](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0119-pascals-triangle-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0010-regular-expression-matching) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/0005-longest-palindromic-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shahanasherin1605/Leetcode_Java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
